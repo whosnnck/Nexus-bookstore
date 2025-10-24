@@ -1,0 +1,37 @@
+<div class="container">
+  <h1>Carrito de Compras</h1>
+  <p>
+    Bienvenido a tu carrito de compras. Aquí puedes revisar los libros que has
+    seleccionado para comprar.
+  </p>
+
+  <div *ngIf="cartItems.length === 0" class="alert alert-info">
+    <p>
+      No tienes libros en tu carrito. ¡Explora nuestra colección y añade
+      algunos!
+    </p>
+  </div>
+
+  <div *ngFor="let item of cartItems" class="row mb-3">
+    <div class="col-md-4">
+      <img [src]="item.imageUrl" alt="{{ item.title }}" class="img-fluid" />
+    </div>
+    <div class="col-md-8">
+      <h3>{{ item.title }}</h3>
+      <p><strong>Autor:</strong> {{ item.author }}</p>
+      <p><strong>Año:</strong> {{ item.year }}</p>
+      <p><strong>Categoría:</strong> {{ item.category }}</p>
+      <p><strong>Precio:</strong> {{ item.price | currency }}</p>
+      <button (click)="removeFromCart(item)" class="btn btn-danger">
+        Eliminar
+      </button>
+    </div>
+  </div>
+
+  <div *ngIf="cartItems.length > 0" class="row">
+    <div class="col-md-12">
+      <h2>Total: {{ totalPrice | currency }}</h2>
+      <button class="btn btn-success">Proceder a la compra</button>
+    </div>
+  </div>
+</div>

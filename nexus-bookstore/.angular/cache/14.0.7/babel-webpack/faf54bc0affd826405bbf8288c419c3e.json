@@ -1,0 +1,1 @@
+{"ast":null,"code":"/**\r\n * Polyfills mínimos para Angular\r\n */\nimport 'zone.js'; // required by Angular\n// Si tu versión necesita: import 'zone.js/dist/zone';","map":null,"metadata":{},"sourceType":"module"}

@@ -1,0 +1,23 @@
+<header class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container">
+    <a class="navbar-brand" href="/">Nexus Bookstore</a>
+    <nav>
+      <a class="nav-link" routerLink="/">Inicio</a>
+      <a class="nav-link" routerLink="/search">Buscar</a>
+      <a class="nav-link" routerLink="/cart">Carrito</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container my-4">
+  <!-- Contenido estático de prueba -->
+  <div class="test-viewport">
+    <h1>Bienvenido a Nexus Bookstore — comprobación</h1>
+    <p>Si ves esto, el AppComponent se está renderizando correctamente.</p>
+  </div>
+
+  <!-- router-outlet: déjalo después de la comprobación -->
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="text-center py-3">© Nexus Bookstore</footer>
